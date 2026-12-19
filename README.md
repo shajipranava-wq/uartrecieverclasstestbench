@@ -1,9 +1,7 @@
 # uartrecieverclasstestbench
 # UART RX Receiver and Baud Tolerance Testbench
 
-![SystemVerilog](https://img.shields.io/badge/language-SystemVerilog-blue)
-![Vivado](https://img.shields.io/badge/simulator-AMD%20Vivado%202025.2-red)
-![Testbench](https://img.shields.io/badge/testbench-class--based-green)
+Language: SystemVerilog | Simulator: AMD Vivado 2025.2 | Testbench: class-based
 
 A UART receiver with an RX FIFO, plus a class-based SystemVerilog testbench that measures baud-rate tolerance and checks the receiver's behavior under error conditions (too fast, too slow, glitches, bad stop bit). Simulated in AMD Vivado 2025.2.
 
